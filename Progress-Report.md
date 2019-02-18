@@ -9,6 +9,7 @@ Meeting Minutes:
 Attributions:
 
 * Each team member contributed equally
+* Each member created a basic hello world application 
 
 Meeting Date: 2/15/2019
 
