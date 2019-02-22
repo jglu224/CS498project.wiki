@@ -33,3 +33,13 @@ Task B: Create scoreboard  (3)
 Create textbox on display that displays summed score returned from Task A's function. 
 Task C: Format scoreboard (1)
 Format scoreboard so it is in bottom right corner. 
+
+5. Parse JSON Questions
+Task A: Receive JSON file from API website
+Using category and difficulty settings chosen by user on starting page, generate URL to import JSON file of generated questions
+into applicatoin code. 
+Task B: Parse JSON code
+Parse JSON string into individual question objects. 
+Task C: Display one question on scree
+Display one question object per screen, design buttons for answers and link it to scoreboard. 
+
