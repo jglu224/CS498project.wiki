@@ -41,3 +41,10 @@ Attributions:
 * Tom will work on parsing
 * Josh will work on pulling the API
 * Alex and Bailey will work on layout and styling
+
+Meeting Date : 3/18/2019
+Meeting Minutes:
+* Talked about iteration 2
+
+Attributions:
+* Prepared for iteration 2
