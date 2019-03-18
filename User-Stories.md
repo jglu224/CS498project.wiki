@@ -18,13 +18,13 @@ Add buttons to answers for user to click choice
 
 3. Pop-up Correct/Incorrect
 Task A: Pop-up for correct answers  (3)
-Use snackbar function for pop-up message saying user chose correct answers, this function returns 1 for scoreboard counter. 
+Use toast function for pop-up message saying user chose correct answers, this function returns 1 for scoreboard counter. 
 Task B: Pop-up for incorrect answers  (1)
-Use snackbar function for pop-up message saying user chose incorrect answers, this function returns 0 for scoreboard counter. 
+Use toast function for pop-up message saying user chose incorrect answers, this function returns 0 for scoreboard counter. 
 Task C: Code button for correct answer (2)
-Add code to button for correct answer to call snackbar function for pop-up saying "correct". 
+Add code to button for correct answer to call toast function for pop-up saying "correct". 
 Task D: Code button for incorrect answer  (2)
-Add code to button for incorrect answers to call snackbar function for pop-up saying "incorrect".
+Add code to button for incorrect answers to call toast function for pop-up saying "incorrect".
 
 4. Scoreboard
 Task A: Create counter function (3)
