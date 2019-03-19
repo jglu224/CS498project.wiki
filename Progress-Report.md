@@ -28,6 +28,7 @@ Meeting Minutes
 
 Attributions:
 * Created user stories
+* Committed code to GitHub
 
 Meeting Date: 2/22/2019
 Meeting Minutes:
@@ -42,8 +43,18 @@ Attributions:
 * Josh will work on pulling the API
 * Alex and Bailey will work on layout and styling
 
+Meeting Date: 3/8/2019
+Meeting Minutes:
+* This meeting was held for 30 minutes
+* Discussed work to be done over spring break
+
+Attributions:
+* Continue to work on tasks from previous week during spring break 
+
 Meeting Date : 3/18/2019
 Meeting Minutes:
+* This meeting was held for 20 minutes
+* Discussed any further issues moving forward (Android emulator using in Android Studios has given us some problems)
 * Talked about iteration 2
 
 Attributions:
