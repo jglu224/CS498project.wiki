@@ -85,3 +85,18 @@ Attributions
 Direction:
 * The team is ready for iteration 2
 * Will continue to work on user stories to complete project
+
+Meeting Date: 3/29/2019
+Meeting Minutes:
+* This meeting was held for 1 hour. 
+* Discussed what needs to be done as we move forward with the project
+
+Attributions:
+* App logo is implemented
+* Worked on bugs 
+* Figured out that we need to work on screen configuration. (Need to change back to wrap text)
+
+Direction:
+* Need to fix quotes bug
+* Need to work on aesthetics
+* Make more unit tests
