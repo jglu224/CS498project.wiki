@@ -100,3 +100,14 @@ Direction:
 * Need to fix quotes bug
 * Need to work on aesthetics
 * Make more unit tests
+
+Meeting Date: 4/5/2019
+Meeting Minutes:
+* This meeting was held for 50 minutes
+* Discussed work that needs to be completed for iteration 3
+
+Attributions:
+* Have 6 unit tests
+
+Directions:
+* Moving forward with iteration 3
