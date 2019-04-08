@@ -43,5 +43,9 @@ Parse JSON string into individual question objects.
 Task C: Display one question on screen
 Display one question object per screen, design buttons for answers and link it to scoreboard. 
 
+6. Format colors and margins
+Task A: Add padding to radio buttons for readability. (1)
+Task B: Change text color of all layout pages so it contrasts with background. (1)
+Task C: Add padding to question so it doesn't hug sides of screen. (1)
 
 
